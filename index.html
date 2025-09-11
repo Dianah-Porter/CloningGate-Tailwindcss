@@ -97,9 +97,10 @@ from coming back</a>
     
     </div>
     <div class="relative mb-24"> <!--lab technician-->
-        <div class=""><img src="./images/technician.avif" alt="" class=""></div>
-        <div class="bg-blue-950 mx-8 absolute top-32 md:top-56 py-6 lg:w-[40rem] lg:top-24 ">
-          <section class=" border-[1px] mx-6 text-white space-y-4 p-6 text-center border-gray-100 " >
+        <div class="hidden lg:flex"><img src="./images/technician.avif" alt="" class=""></div>
+        <div class="flex lg:hidden"><img src="./images/padl-lab-technician_1.jpeg" alt=""></div>
+        <div class="bg-blue-950 mx-8 absolute top-56 py-2 lg:w-[40rem] lg:top-24 ">
+          <section class=" border-[1px] mx-2 text-white space-y-4 lg:space-y-8 py-16 lg:py-16 lg:p-2 text-center border-gray-100 " >
           <h3>HEALTH & MEDICINE</h3>
           <h2 class="texhover:underline font-serif text-2xl hover:underline">Keeping food safe and animals healthy</h2>
           <p class="text-3xl py-0 text-gray-100">-</p>
@@ -108,7 +109,62 @@ from coming back</a>
         </section>
         </div> 
     </div>
-    <div><p class="md:text-[52px] text-[32px] mt-8 text-blue-900 font-serif "><span class="border-b-4 border-gray-500">U</span>pcoming Events</p></div>
+    <div><p class="md:text-[52px] text-[32px] mt-80 px-8 pb-6 lg:mt-8  text-blue-900 font-serif "><span class="border-b-4 border-gray-500">U</span>pcoming Events</p></div>
+
+    <div class="flex overflow-x-scroll md:overflow-hidden lg:grid lg:grid-cols-3 px-8 gap-6 pb-12">  <!--3divs-->
+       <div class="1 lg:border-r-[1px] w-60 md:w-80 flex-shrink-0">
+        <div class="relative">
+          <div class="absolute text-white top-0 flex justify-end ml-auto"><i class="fa-3xl fa-solid fa-calendar-week"></i></div>
+          <img src="./images/algorithm-health-teaser.jpeg" alt="" class="h-[13rem] w-full">
+        <div class="absolute bottom-0 pr-48 pt-8 bg-white text-blue-950"><p><span class="border-b-4 border-gray-500">SP</span>ECIAL EVENTS</p></div>
+        </div>
+        <div class="text-blue-800 space-y-6 border-b-2 border-red-800 lg:border-none">
+          <p class="pt-4 text-3xl text-blue-950 font-serif hover:underline ">Cores Day 2025</p>
+          <h2 class="">The annual Cores Day event is a joint venture between Penn Vet, the Children’s Hospital of Philadelphia, the Perelman School of Medicine, and the Wistar Institute to showcase the many biomedical research services and resources available at Penn. This program is an opportunity for students, faculty, and staff to learn about research core facilities across the University and speak with core facility personnel. Register to attend.</p>    
+        </div>
+      </div>
+      <div class="2 lg:border-r-[1px] w-60 md:w-80 flex-shrink-0">
+        <div class="relative">
+          <div class="absolute text-white top-0 flex justify-end ml-auto"><i class="fa-3xl fa-solid fa-calendar-week"></i></div>
+          <img src="./images/killingsworth-matt-PNAS-money-study-teaser.jpeg" alt="" class="h-[13rem] w-full">
+        <div class="absolute bottom-0 pr-48 pt-8 bg-white text-blue-950"><p><span class="border-b-4 border-gray-500">TA</span>LKS</p></div>
+        </div>
+        <div class="text-blue-800 space-y-6">
+          <p class="pt-4 text-3xl text-blue-950 font-serif hover:underline ">Record Borrowing Amid Budget Strains</p>
+          <h2 class="">Organized by the Penn Institute for Urban Research, this expert panel—moderated by William Glasgall, Penn IUR Fellow and Volcker Alliance Public Finance Advisor, and Susan Wachter, co-director of Penn IUR and Wharton professor—will address the unparalleled boom in state and local borrowing in the face of federal spending cuts and pressure on budgets. Register to attend.</p>    
+        </div>
+      </div>
+      <div class="3 w-60 md:w-80 flex-shrink-0">
+        <div class="relative">
+          <div class="absolute text-white top-0 flex justify-end ml-auto"><i class="fa-3xl fa-solid fa-calendar-week"></i></div>
+          <img src="./images/wharton-ai-teaser.jpeg" alt="" class="h-[13rem] w-full">
+        <div class="absolute bottom-0 pr-48 pt-8 bg-white text-blue-950"><p><span class="border-b-4 border-gray-500">SP</span>ECIAL EVENTS</p></div>
+        </div>
+        <div class="text-blue-800 space-y-6">
+          <p class="pt-4 text-3xl text-blue-950 font-serif hover:underline ">Wharton People Analytics: Info Session</p>
+          <h2 class="">Hosted by Wharton People Analytics (WPA), this information session will highlight upcoming programming, research opportunities, and resources available to students this fall. Philly-themed snacks and Wharton swag will be available. Open to undergraduate and graduate students. Register to attend.</p>    
+        </div>
+      </div>
+    </div>
+    <div><p class="text-center  my-8 pb-12 text-blue-950 font-bold hover:underline lg:flex lg:ml-6 ">MORE EVENTS VIA PENN TODAY</p></div>
+    <div class="lg:flex lg:gap-2 space-y-6 mb-24"> <!--2 blue flexboxes-->
+       <div class="bg-blue-950 mt-6 mx-8 py-2 lg:w-[40rem]">
+          <div class=" border-[1px] mx-2 text-white space-y-4 px-24 lg:space-y-8 py-16 lg:py-16  text-center border-gray-100 " >
+          <h2 class=" font-serif text-2xl ">Federal Government Updates</h2>
+          <p class="text-3xl py-0 text-gray-100">-</p>
+          <p>Penn is closely monitoring federal policy changes affecting institutions of higher education and academic health systems.</p>
+          <button class="px-12 py-4 border-[1px] rounded-full hover:text-blue-900 hover:bg-white ">LEARN MORE</button>
+        </div>
+        </div>
+         <div class="bg-blue-950 mx-8 pt-2 -pb-4 lg:w-[40rem]">
+          <div class=" border-[1px] mx-2 text-white space-y-4 px-24 lg:space-y-8 py-16 lg:py-16 lg:p-2 text-center border-gray-100 " >
+          <h2 class=" font-serif text-2xl ">Title IX Compliance in Athletics</h2>
+          <p class="text-3xl  py-0 text-gray-100">-</p>
+          <p class="px-24">Penn's Title IX Resolution with the U.S. Department of Education Office for Civil Rights </p>
+          <button class="px-12 mt-32 py-4 border-[1px]  rounded-full mb-32 hover:text-blue-900 hover:bg-white ">LEARN MORE</button>
+        </div>
+        </div>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
